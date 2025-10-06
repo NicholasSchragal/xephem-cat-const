@@ -15,6 +15,8 @@ Just clone this repo and ensure you have the following dependencies installed in
 
 Using this script requires modifying the `if __name__ == "__main__"` block at the bottom of the script with the path to the catalog in the variable "cat". Further, other arguments for the outputcal() fuction can be modified here. The script will output the Xephem catalog with the same name as the input .csv.
 
+The output .edb file can then be moved to the control computer. Instructions for doing this can be found in the white 61" eyepiece observing binder.
+
 The driver function of this script is the outputcal() function. Its arguments are as follows:
 - cat_in: A string (or path-like object) that points to the .csv file you want to convert into an Xephem catalog
 - name_col: The name of the column in the .csv file that contains the names of the objects that you want in the resulting catalog. Defaults to "name"
